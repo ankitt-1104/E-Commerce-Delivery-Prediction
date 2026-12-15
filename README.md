@@ -35,6 +35,10 @@ An international e-commerce company selling electronic products wants to know in
 - **Discount and weight** account for about 92% of the Random Forest's feature importance.
 - **Warehouse block, shipment mode and gender** barely matter: every group is 59–60% late.
 
+## Power BI dashboard
+
+`E-Commerce_Dashboard.pbix` is the interactive EDA dashboard built on the same data. It has KPI cards (total orders, late %, on-time %), DAX measures, charts of late orders by warehouse, shipment mode, product importance, gender and customer care calls, and slicers for shipment mode, warehouse, product importance and gender. Open it in [Power BI Desktop](https://powerbi.microsoft.com/desktop/). If it asks to refresh, point the data source at `E_Commerce.csv` in this folder.
+
 ## Run it
 
 ```bash
@@ -48,3 +52,4 @@ The notebook loads `E_Commerce.csv` from the same folder.
 
 - `E-Commerce_project.ipynb`: the full analysis and modelling notebook, with outputs
 - `E_Commerce.csv`: the dataset (public E-Commerce Shipping dataset)
+- `E-Commerce_Dashboard.pbix`: the Power BI EDA dashboard
