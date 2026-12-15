@@ -4,6 +4,8 @@ Predicting whether an e-commerce order will reach the customer on time, and find
 
 **Tools:** Python (Pandas, NumPy, Matplotlib, Seaborn, scikit-learn) · Power BI for the EDA dashboard
 
+![Power BI delivery dashboard](images/powerbi_dashboard.png)
+
 ## Problem
 
 An international e-commerce company selling electronic products wants to know in advance whether an order will be delivered late. The dataset has **10,999 orders** with 10 input features: warehouse block, shipment mode, customer care calls, customer rating, product cost, prior purchases, product importance, gender, discount offered and product weight. The target is `Reached.on.Time_Y.N`, where 1 means late and 0 means on time. **59.7% of orders were late.**
@@ -28,12 +30,18 @@ An international e-commerce company selling electronic products wants to know in
 - When the tree models predict "late", they are right almost every time (96–98% precision).
 - Accuracy levels off near 68% because about 73% of orders have a near coin-flip late rate whatever their other features. The limit comes from the data, not the model.
 
+![Model comparison on the test set](images/model_comparison.png)
+
 ## Key insights
 
 - **Discount drives lateness:** every order with a discount above 10 arrived late.
 - **The 2–4 kg weight band:** 1,787 of 1,788 orders in this band were late.
 - **Discount and weight** account for about 92% of the Random Forest's feature importance.
 - **Warehouse block, shipment mode and gender** barely matter: every group is 59–60% late.
+
+![Late rate by discount and weight](images/late_rate_discount_weight.png)
+
+![Feature importance](images/feature_importance.png)
 
 ## Power BI dashboard
 
@@ -53,3 +61,4 @@ The notebook loads `E_Commerce.csv` from the same folder.
 - `E-Commerce_project.ipynb`: the full analysis and modelling notebook, with outputs
 - `E_Commerce.csv`: the dataset (public E-Commerce Shipping dataset)
 - `E-Commerce_Dashboard.pbix`: the Power BI EDA dashboard
+- `images/`: dashboard and chart screenshots used in this README
